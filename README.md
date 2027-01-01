@@ -1,2 +1,2 @@
 # ux_first_step
-this if first git repository
+this if very  first git repository
